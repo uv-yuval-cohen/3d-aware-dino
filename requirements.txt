@@ -1,0 +1,18 @@
+# Phase 1: LoRA Fine-tuning for DINO Self-Supervised Learning
+# Compatible with Mac M4 Pro (MPS) and RTX4090 (CUDA)
+
+# Core PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Model and LoRA libraries
+timm>=0.9.0                    # DINO ViT-B/16 model loading
+peft>=0.7.0                    # Parameter Efficient Fine-Tuning (LoRA)
+transformers>=4.30.0           # Alternative model loading (backup)
+
+# Utilities
+numpy>=1.24.0
+Pillow>=9.0.0                  # Image processing
+
+# Optional: Better progress bars and logging
+tqdm>=4.65.0
