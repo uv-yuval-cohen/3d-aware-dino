@@ -1,0 +1,341 @@
+2025-09-08 18:08:10,516 - __main__ - INFO - Starting Phase 2 - Full Training Mode
+2025-09-08 18:08:10,516 - __main__ - INFO - Arguments: {'quick_test': False, 'run_tests': True, 'epochs': 50, 'lr': 0.0001, 'weight_decay': 0.04, 'max_steps_per_epoch': 50, 'plot_frequency': 5, 'resume': None, 'seed': 1736}
+2025-09-08 18:08:10,631 - __main__ - INFO - Using CUDA: NVIDIA GeForce RTX 4090 (50.9GB)
+2025-09-08 18:08:10,631 - __main__ - INFO - Batch size: 8
+2025-09-08 18:08:10,634 - __main__ - INFO - Dataset created successfully: 100 views
+2025-09-08 18:08:10,964 - __main__ - INFO - Crops per view: 10
+2025-09-08 18:08:10,964 - __main__ - INFO - DataLoader created: 12 batches, 4 workers
+2025-09-08 18:08:10,966 - __main__ - INFO - Loading DINO ViT-B/16 model...
+2025-09-08 18:08:12,098 - timm.models._builder - INFO - Loading pretrained weights from Hugging Face hub (timm/vit_base_patch16_224.dino)
+2025-09-08 18:08:12,328 - timm.models._hub - INFO - [timm/vit_base_patch16_224.dino] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2025-09-08 18:08:12,639 - __main__ - INFO - Total parameters: 93,746,944
+2025-09-08 18:08:12,639 - __main__ - INFO -   - RayEmbeddingMLP: 265,984
+2025-09-08 18:08:12,639 - __main__ - INFO -   - MultiViewAggregation: 7,092,480
+2025-09-08 18:08:12,639 - __main__ - INFO - Trainable parameters: 7,948,288 (8.48%)
+2025-09-08 18:08:12,799 - __main__ - INFO - Model output dimension: 768
+2025-09-08 18:08:15,439 - __main__ - INFO - Training setup complete: 20 crops, 5 warmup epochs
+2025-09-08 18:08:15,439 - __main__ - INFO - Momentum schedule: 0.996 -> 1.000
+2025-09-08 18:08:15,439 - __main__ - INFO - Starting training loop...
+2025-09-08 18:08:18,888 - __main__ - INFO - ✅ AGG token gradient norm: 0.0365
+2025-09-08 18:08:18,888 - __main__ - INFO - ✅ Transformer 'in_proj_weight' gradient norm: 0.0585
+2025-09-08 18:08:18,888 - __main__ - INFO - ✅ Transformer 'in_proj_bias' gradient norm: 0.0030
+2025-09-08 18:08:18,888 - __main__ - INFO - ✅ Transformer 'weight' gradient norm: 0.0674
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'bias' gradient norm: 0.0051
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'weight' gradient norm: 0.0358
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'bias' gradient norm: 0.0015
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'weight' gradient norm: 0.0738
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'bias' gradient norm: 0.0043
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'weight' gradient norm: 0.0015
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Transformer 'bias' gradient norm: 0.0021
+2025-09-08 18:08:18,889 - __main__ - INFO - Gradient check: 50 LoRA params, 0 base params, total norm: 393.0967
+2025-09-08 18:08:18,889 - __main__ - INFO - ✅ Gradient verification passed
+2025-09-08 18:08:31,232 - __main__ - INFO - Epoch averages - DINO: 62.2197, Cosine: 0.3889, Combined: 62.2391
+2025-09-08 18:08:31,243 - __main__ - INFO - Epoch 1/50 completed in 15.8s
+2025-09-08 18:08:31,244 - __main__ - INFO - DINO Loss: 62.2197, LR: 0.00010
+2025-09-08 18:08:31,775 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_0.pt
+2025-09-08 18:08:32,265 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:08:32,266 - __main__ - INFO - New best loss: 62.2197
+2025-09-08 18:08:46,938 - __main__ - INFO - Epoch averages - DINO: 48.4882, Cosine: 0.1345, Combined: 48.4949
+2025-09-08 18:08:46,954 - __main__ - INFO - Epoch 2/50 completed in 14.7s
+2025-09-08 18:08:46,956 - __main__ - INFO - DINO Loss: 48.4882, LR: 0.00010
+2025-09-08 18:08:47,472 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_1.pt
+2025-09-08 18:08:47,974 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:08:47,974 - __main__ - INFO - New best loss: 48.4882
+2025-09-08 18:09:02,621 - __main__ - INFO - Epoch averages - DINO: 40.1213, Cosine: 0.1208, Combined: 40.1274
+2025-09-08 18:09:02,634 - __main__ - INFO - Epoch 3/50 completed in 14.7s
+2025-09-08 18:09:02,638 - __main__ - INFO - DINO Loss: 40.1213, LR: 0.00010
+2025-09-08 18:09:03,158 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_2.pt
+2025-09-08 18:09:03,658 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:09:03,659 - __main__ - INFO - New best loss: 40.1213
+2025-09-08 18:09:03,659 - __main__ - INFO - Loss plateau/increasing (trend: 0.0000)
+2025-09-08 18:09:18,355 - __main__ - INFO - Epoch averages - DINO: 33.8496, Cosine: 0.1149, Combined: 33.8553
+2025-09-08 18:09:18,365 - __main__ - INFO - Epoch 4/50 completed in 14.7s
+2025-09-08 18:09:18,365 - __main__ - INFO - DINO Loss: 33.8496, LR: 0.00010
+2025-09-08 18:09:18,753 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_3.pt
+2025-09-08 18:09:19,267 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:09:19,268 - __main__ - INFO - New best loss: 33.8496
+2025-09-08 18:09:19,268 - __main__ - INFO - Loss plateau/increasing (trend: 0.0000)
+2025-09-08 18:09:34,093 - __main__ - INFO - Epoch averages - DINO: 28.1346, Cosine: 0.1149, Combined: 28.1403
+2025-09-08 18:09:34,108 - __main__ - INFO - Epoch 5/50 completed in 14.8s
+2025-09-08 18:09:34,108 - __main__ - INFO - DINO Loss: 28.1346, LR: 0.00010
+2025-09-08 18:09:35,369 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_005.png
+2025-09-08 18:09:35,369 - __main__ - INFO - Current loss components - DINO: 28.1249, Cosine: 0.1276, Ratio: 0.005
+2025-09-08 18:09:35,770 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_4.pt
+2025-09-08 18:09:36,311 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:09:36,311 - __main__ - INFO - New best loss: 28.1346
+2025-09-08 18:09:36,705 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_4.pt
+2025-09-08 18:09:36,705 - __main__ - INFO - Loss plateau/increasing (trend: 0.0000)
+2025-09-08 18:09:51,546 - __main__ - INFO - Epoch averages - DINO: 24.0606, Cosine: 0.1135, Combined: 24.0663
+2025-09-08 18:09:51,560 - __main__ - INFO - Epoch 6/50 completed in 14.9s
+2025-09-08 18:09:51,560 - __main__ - INFO - DINO Loss: 24.0606, LR: 0.00010
+2025-09-08 18:09:51,942 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_5.pt
+2025-09-08 18:09:52,444 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:09:52,445 - __main__ - INFO - New best loss: 24.0606
+2025-09-08 18:09:52,446 - __main__ - INFO - Loss improving (trend: -21.5948)
+2025-09-08 18:10:07,153 - __main__ - INFO - Epoch averages - DINO: 18.7479, Cosine: 0.1030, Combined: 18.7531
+2025-09-08 18:10:07,164 - __main__ - INFO - Epoch 7/50 completed in 14.7s
+2025-09-08 18:10:07,166 - __main__ - INFO - DINO Loss: 18.7479, LR: 0.00010
+2025-09-08 18:10:07,596 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_6.pt
+2025-09-08 18:10:08,100 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:10:08,100 - __main__ - INFO - New best loss: 18.7479
+2025-09-08 18:10:08,100 - __main__ - INFO - Loss improving (trend: -17.1720)
+2025-09-08 18:10:22,853 - __main__ - INFO - Epoch averages - DINO: 16.5001, Cosine: 0.1133, Combined: 16.5058
+2025-09-08 18:10:22,864 - __main__ - INFO - Epoch 8/50 completed in 14.8s
+2025-09-08 18:10:22,866 - __main__ - INFO - DINO Loss: 16.5001, LR: 0.00009
+2025-09-08 18:10:23,255 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_7.pt
+2025-09-08 18:10:23,765 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:10:23,766 - __main__ - INFO - New best loss: 16.5001
+2025-09-08 18:10:23,766 - __main__ - INFO - Loss improving (trend: -14.2656)
+2025-09-08 18:10:38,725 - __main__ - INFO - Epoch averages - DINO: 14.0380, Cosine: 0.1067, Combined: 14.0433
+2025-09-08 18:10:38,737 - __main__ - INFO - Epoch 9/50 completed in 15.0s
+2025-09-08 18:10:38,740 - __main__ - INFO - DINO Loss: 14.0380, LR: 0.00009
+2025-09-08 18:10:39,157 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_8.pt
+2025-09-08 18:10:39,661 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:10:39,662 - __main__ - INFO - New best loss: 14.0380
+2025-09-08 18:10:39,662 - __main__ - INFO - Loss improving (trend: -12.2529)
+2025-09-08 18:10:54,385 - __main__ - INFO - Epoch averages - DINO: 14.0247, Cosine: 0.1072, Combined: 14.0301
+2025-09-08 18:10:54,396 - __main__ - INFO - Epoch 10/50 completed in 14.7s
+2025-09-08 18:10:54,397 - __main__ - INFO - DINO Loss: 14.0247, LR: 0.00009
+2025-09-08 18:10:55,507 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_010.png
+2025-09-08 18:10:55,507 - __main__ - INFO - Current loss components - DINO: 12.1724, Cosine: 0.0927, Ratio: 0.008
+2025-09-08 18:10:55,894 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_9.pt
+2025-09-08 18:10:56,399 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:10:56,400 - __main__ - INFO - New best loss: 14.0247
+2025-09-08 18:10:56,779 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_9.pt
+2025-09-08 18:10:56,780 - __main__ - INFO - Loss improving (trend: -8.7934)
+2025-09-08 18:11:11,546 - __main__ - INFO - Epoch averages - DINO: 12.9602, Cosine: 0.1074, Combined: 12.9656
+2025-09-08 18:11:11,559 - __main__ - INFO - Epoch 11/50 completed in 14.8s
+2025-09-08 18:11:11,559 - __main__ - INFO - DINO Loss: 12.9602, LR: 0.00009
+2025-09-08 18:11:11,944 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_10.pt
+2025-09-08 18:11:12,457 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:11:12,458 - __main__ - INFO - New best loss: 12.9602
+2025-09-08 18:11:12,459 - __main__ - INFO - Loss improving (trend: -6.0952)
+2025-09-08 18:11:27,215 - __main__ - INFO - Epoch averages - DINO: 11.5117, Cosine: 0.1027, Combined: 11.5168
+2025-09-08 18:11:27,229 - __main__ - INFO - Epoch 12/50 completed in 14.8s
+2025-09-08 18:11:27,229 - __main__ - INFO - DINO Loss: 11.5117, LR: 0.00009
+2025-09-08 18:11:27,610 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_11.pt
+2025-09-08 18:11:28,111 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:11:28,111 - __main__ - INFO - New best loss: 11.5117
+2025-09-08 18:11:28,112 - __main__ - INFO - Loss improving (trend: -3.5965)
+2025-09-08 18:11:42,703 - __main__ - INFO - Epoch averages - DINO: 10.6780, Cosine: 0.0991, Combined: 10.6829
+2025-09-08 18:11:42,717 - __main__ - INFO - Epoch 13/50 completed in 14.6s
+2025-09-08 18:11:42,719 - __main__ - INFO - DINO Loss: 10.6780, LR: 0.00008
+2025-09-08 18:11:43,103 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_12.pt
+2025-09-08 18:11:43,597 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:11:43,598 - __main__ - INFO - New best loss: 10.6780
+2025-09-08 18:11:43,598 - __main__ - INFO - Loss improving (trend: -3.1377)
+2025-09-08 18:11:58,300 - __main__ - INFO - Epoch averages - DINO: 9.0985, Cosine: 0.1039, Combined: 9.1037
+2025-09-08 18:11:58,310 - __main__ - INFO - Epoch 14/50 completed in 14.7s
+2025-09-08 18:11:58,311 - __main__ - INFO - DINO Loss: 9.0985, LR: 0.00008
+2025-09-08 18:11:58,691 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_13.pt
+2025-09-08 18:11:59,193 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:11:59,194 - __main__ - INFO - New best loss: 9.0985
+2025-09-08 18:11:59,195 - __main__ - INFO - Loss improving (trend: -3.2449)
+2025-09-08 18:12:14,174 - __main__ - INFO - Epoch averages - DINO: 8.9780, Cosine: 0.1067, Combined: 8.9833
+2025-09-08 18:12:14,188 - __main__ - INFO - Epoch 15/50 completed in 15.0s
+2025-09-08 18:12:14,189 - __main__ - INFO - DINO Loss: 8.9780, LR: 0.00008
+2025-09-08 18:12:15,301 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_015.png
+2025-09-08 18:12:15,301 - __main__ - INFO - Current loss components - DINO: 9.6765, Cosine: 0.1066, Ratio: 0.011
+2025-09-08 18:12:15,694 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_14.pt
+2025-09-08 18:12:16,197 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:12:16,198 - __main__ - INFO - New best loss: 8.9780
+2025-09-08 18:12:16,571 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_14.pt
+2025-09-08 18:12:16,571 - __main__ - INFO - Loss improving (trend: -3.2474)
+2025-09-08 18:12:31,455 - __main__ - INFO - Epoch averages - DINO: 9.6932, Cosine: 0.1026, Combined: 9.6983
+2025-09-08 18:12:31,470 - __main__ - INFO - Epoch 16/50 completed in 14.9s
+2025-09-08 18:12:31,471 - __main__ - INFO - DINO Loss: 9.6932, LR: 0.00008
+2025-09-08 18:12:31,471 - __main__ - INFO - Loss improving (trend: -2.4600)
+2025-09-08 18:12:46,288 - __main__ - INFO - Epoch averages - DINO: 7.8817, Cosine: 0.1029, Combined: 7.8869
+2025-09-08 18:12:46,305 - __main__ - INFO - Epoch 17/50 completed in 14.8s
+2025-09-08 18:12:46,306 - __main__ - INFO - DINO Loss: 7.8817, LR: 0.00007
+2025-09-08 18:12:46,811 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_16.pt
+2025-09-08 18:12:47,311 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:12:47,312 - __main__ - INFO - New best loss: 7.8817
+2025-09-08 18:12:47,313 - __main__ - INFO - Loss improving (trend: -1.5784)
+2025-09-08 18:13:01,990 - __main__ - INFO - Epoch averages - DINO: 8.0403, Cosine: 0.1076, Combined: 8.0457
+2025-09-08 18:13:02,007 - __main__ - INFO - Epoch 18/50 completed in 14.7s
+2025-09-08 18:13:02,007 - __main__ - INFO - DINO Loss: 8.0403, LR: 0.00007
+2025-09-08 18:13:02,008 - __main__ - INFO - Loss improving (trend: -1.0464)
+2025-09-08 18:13:16,973 - __main__ - INFO - Epoch averages - DINO: 8.4644, Cosine: 0.0981, Combined: 8.4693
+2025-09-08 18:13:16,988 - __main__ - INFO - Epoch 19/50 completed in 15.0s
+2025-09-08 18:13:16,989 - __main__ - INFO - DINO Loss: 8.4644, LR: 0.00007
+2025-09-08 18:13:16,989 - __main__ - INFO - Loss improving (trend: -1.1278)
+2025-09-08 18:13:31,962 - __main__ - INFO - Epoch averages - DINO: 7.2094, Cosine: 0.1014, Combined: 7.2145
+2025-09-08 18:13:31,977 - __main__ - INFO - Epoch 20/50 completed in 15.0s
+2025-09-08 18:13:31,977 - __main__ - INFO - DINO Loss: 7.2094, LR: 0.00007
+2025-09-08 18:13:32,996 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_020.png
+2025-09-08 18:13:32,996 - __main__ - INFO - Current loss components - DINO: 8.1065, Cosine: 0.0987, Ratio: 0.012
+2025-09-08 18:13:33,426 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_19.pt
+2025-09-08 18:13:34,024 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:13:34,024 - __main__ - INFO - New best loss: 7.2094
+2025-09-08 18:13:34,471 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_19.pt
+2025-09-08 18:13:34,472 - __main__ - INFO - Loss improving (trend: -0.9463)
+2025-09-08 18:13:49,413 - __main__ - INFO - Epoch averages - DINO: 6.6982, Cosine: 0.0981, Combined: 6.7031
+2025-09-08 18:13:49,426 - __main__ - INFO - Epoch 21/50 completed in 15.0s
+2025-09-08 18:13:49,426 - __main__ - INFO - DINO Loss: 6.6982, LR: 0.00006
+2025-09-08 18:13:49,807 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_20.pt
+2025-09-08 18:13:50,312 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:13:50,313 - __main__ - INFO - New best loss: 6.6982
+2025-09-08 18:13:50,313 - __main__ - INFO - Loss improving (trend: -1.0811)
+2025-09-08 18:14:05,041 - __main__ - INFO - Epoch averages - DINO: 6.9307, Cosine: 0.0988, Combined: 6.9356
+2025-09-08 18:14:05,054 - __main__ - INFO - Epoch 22/50 completed in 14.7s
+2025-09-08 18:14:05,055 - __main__ - INFO - DINO Loss: 6.9307, LR: 0.00006
+2025-09-08 18:14:05,055 - __main__ - INFO - Loss improving (trend: -1.1827)
+2025-09-08 18:14:19,830 - __main__ - INFO - Epoch averages - DINO: 5.8597, Cosine: 0.0994, Combined: 5.8646
+2025-09-08 18:14:19,840 - __main__ - INFO - Epoch 23/50 completed in 14.8s
+2025-09-08 18:14:19,841 - __main__ - INFO - DINO Loss: 5.8597, LR: 0.00006
+2025-09-08 18:14:20,222 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_22.pt
+2025-09-08 18:14:20,723 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:14:20,723 - __main__ - INFO - New best loss: 5.8597
+2025-09-08 18:14:20,723 - __main__ - INFO - Loss improving (trend: -1.4085)
+2025-09-08 18:14:35,649 - __main__ - INFO - Epoch averages - DINO: 6.2291, Cosine: 0.1013, Combined: 6.2342
+2025-09-08 18:14:35,666 - __main__ - INFO - Epoch 24/50 completed in 14.9s
+2025-09-08 18:14:35,667 - __main__ - INFO - DINO Loss: 6.2291, LR: 0.00005
+2025-09-08 18:14:35,667 - __main__ - INFO - Loss improving (trend: -1.1175)
+2025-09-08 18:14:50,609 - __main__ - INFO - Epoch averages - DINO: 6.3127, Cosine: 0.1001, Combined: 6.3177
+2025-09-08 18:14:50,624 - __main__ - INFO - Epoch 25/50 completed in 15.0s
+2025-09-08 18:14:50,625 - __main__ - INFO - DINO Loss: 6.3127, LR: 0.00005
+2025-09-08 18:14:51,670 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_025.png
+2025-09-08 18:14:51,670 - __main__ - INFO - Current loss components - DINO: 5.7691, Cosine: 0.1104, Ratio: 0.019
+2025-09-08 18:14:52,054 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_24.pt
+2025-09-08 18:14:52,054 - __main__ - INFO - Loss improving (trend: -0.8123)
+2025-09-08 18:15:07,017 - __main__ - INFO - Epoch averages - DINO: 5.9587, Cosine: 0.0958, Combined: 5.9635
+2025-09-08 18:15:07,033 - __main__ - INFO - Epoch 26/50 completed in 15.0s
+2025-09-08 18:15:07,033 - __main__ - INFO - DINO Loss: 5.9587, LR: 0.00005
+2025-09-08 18:15:07,033 - __main__ - INFO - Loss improving (trend: -0.3293)
+2025-09-08 18:15:21,805 - __main__ - INFO - Epoch averages - DINO: 6.0963, Cosine: 0.1017, Combined: 6.1014
+2025-09-08 18:15:21,820 - __main__ - INFO - Epoch 27/50 completed in 14.8s
+2025-09-08 18:15:21,821 - __main__ - INFO - DINO Loss: 6.0963, LR: 0.00004
+2025-09-08 18:15:21,821 - __main__ - INFO - Loss improving (trend: -0.2172)
+2025-09-08 18:15:36,620 - __main__ - INFO - Epoch averages - DINO: 6.0838, Cosine: 0.0995, Combined: 6.0888
+2025-09-08 18:15:36,635 - __main__ - INFO - Epoch 28/50 completed in 14.8s
+2025-09-08 18:15:36,636 - __main__ - INFO - DINO Loss: 6.0838, LR: 0.00004
+2025-09-08 18:15:36,636 - __main__ - INFO - Loss improving (trend: -0.0875)
+2025-09-08 18:15:51,506 - __main__ - INFO - Epoch averages - DINO: 6.2357, Cosine: 0.1035, Combined: 6.2408
+2025-09-08 18:15:51,521 - __main__ - INFO - Epoch 29/50 completed in 14.9s
+2025-09-08 18:15:51,522 - __main__ - INFO - DINO Loss: 6.2357, LR: 0.00004
+2025-09-08 18:15:51,522 - __main__ - INFO - Loss improving (trend: -0.0282)
+2025-09-08 18:16:06,385 - __main__ - INFO - Epoch averages - DINO: 5.8402, Cosine: 0.1055, Combined: 5.8455
+2025-09-08 18:16:06,399 - __main__ - INFO - Epoch 30/50 completed in 14.9s
+2025-09-08 18:16:06,399 - __main__ - INFO - DINO Loss: 5.8402, LR: 0.00004
+2025-09-08 18:16:07,398 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_030.png
+2025-09-08 18:16:07,398 - __main__ - INFO - Current loss components - DINO: 7.6741, Cosine: 0.0964, Ratio: 0.013
+2025-09-08 18:16:07,779 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_29.pt
+2025-09-08 18:16:08,290 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:16:08,291 - __main__ - INFO - New best loss: 5.8402
+2025-09-08 18:16:08,665 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_29.pt
+2025-09-08 18:16:08,665 - __main__ - INFO - Loss improving (trend: -0.0693)
+2025-09-08 18:16:23,562 - __main__ - INFO - Epoch averages - DINO: 5.2208, Cosine: 0.1037, Combined: 5.2260
+2025-09-08 18:16:23,574 - __main__ - INFO - Epoch 31/50 completed in 14.9s
+2025-09-08 18:16:23,575 - __main__ - INFO - DINO Loss: 5.2208, LR: 0.00003
+2025-09-08 18:16:23,956 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_30.pt
+2025-09-08 18:16:24,477 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:16:24,478 - __main__ - INFO - New best loss: 5.2208
+2025-09-08 18:16:24,478 - __main__ - INFO - Loss improving (trend: -0.2807)
+2025-09-08 18:16:39,276 - __main__ - INFO - Epoch averages - DINO: 5.5377, Cosine: 0.0962, Combined: 5.5425
+2025-09-08 18:16:39,290 - __main__ - INFO - Epoch 32/50 completed in 14.8s
+2025-09-08 18:16:39,291 - __main__ - INFO - DINO Loss: 5.5377, LR: 0.00003
+2025-09-08 18:16:39,291 - __main__ - INFO - Loss improving (trend: -0.6057)
+2025-09-08 18:16:54,070 - __main__ - INFO - Epoch averages - DINO: 5.4336, Cosine: 0.1000, Combined: 5.4386
+2025-09-08 18:16:54,086 - __main__ - INFO - Epoch 33/50 completed in 14.8s
+2025-09-08 18:16:54,088 - __main__ - INFO - DINO Loss: 5.4336, LR: 0.00003
+2025-09-08 18:16:54,088 - __main__ - INFO - Loss improving (trend: -0.6559)
+2025-09-08 18:17:08,866 - __main__ - INFO - Epoch averages - DINO: 5.2328, Cosine: 0.1005, Combined: 5.2378
+2025-09-08 18:17:08,877 - __main__ - INFO - Epoch 34/50 completed in 14.8s
+2025-09-08 18:17:08,880 - __main__ - INFO - DINO Loss: 5.2328, LR: 0.00002
+2025-09-08 18:17:08,880 - __main__ - INFO - Loss improving (trend: -0.3642)
+2025-09-08 18:17:23,658 - __main__ - INFO - Epoch averages - DINO: 5.3769, Cosine: 0.0920, Combined: 5.3815
+2025-09-08 18:17:23,672 - __main__ - INFO - Epoch 35/50 completed in 14.8s
+2025-09-08 18:17:23,675 - __main__ - INFO - DINO Loss: 5.3769, LR: 0.00002
+2025-09-08 18:17:24,718 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_035.png
+2025-09-08 18:17:24,718 - __main__ - INFO - Current loss components - DINO: 5.0468, Cosine: 0.0751, Ratio: 0.015
+2025-09-08 18:17:25,110 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_34.pt
+2025-09-08 18:17:25,110 - __main__ - INFO - Loss improving (trend: -0.1851)
+2025-09-08 18:17:39,857 - __main__ - INFO - Epoch averages - DINO: 5.7251, Cosine: 0.1006, Combined: 5.7301
+2025-09-08 18:17:39,868 - __main__ - INFO - Epoch 36/50 completed in 14.8s
+2025-09-08 18:17:39,868 - __main__ - INFO - DINO Loss: 5.7251, LR: 0.00002
+2025-09-08 18:17:39,869 - __main__ - INFO - Loss plateau/increasing (trend: 0.0476)
+2025-09-08 18:17:54,552 - __main__ - INFO - Epoch averages - DINO: 5.5130, Cosine: 0.0954, Combined: 5.5178
+2025-09-08 18:17:54,565 - __main__ - INFO - Epoch 37/50 completed in 14.7s
+2025-09-08 18:17:54,565 - __main__ - INFO - DINO Loss: 5.5130, LR: 0.00002
+2025-09-08 18:17:54,565 - __main__ - INFO - Loss plateau/increasing (trend: 0.1370)
+2025-09-08 18:18:09,369 - __main__ - INFO - Epoch averages - DINO: 5.3876, Cosine: 0.0953, Combined: 5.3924
+2025-09-08 18:18:09,383 - __main__ - INFO - Epoch 38/50 completed in 14.8s
+2025-09-08 18:18:09,385 - __main__ - INFO - DINO Loss: 5.3876, LR: 0.00001
+2025-09-08 18:18:09,385 - __main__ - INFO - Loss plateau/increasing (trend: 0.1941)
+2025-09-08 18:18:24,208 - __main__ - INFO - Epoch averages - DINO: 5.1727, Cosine: 0.0950, Combined: 5.1775
+2025-09-08 18:18:24,222 - __main__ - INFO - Epoch 39/50 completed in 14.8s
+2025-09-08 18:18:24,222 - __main__ - INFO - DINO Loss: 5.1727, LR: 0.00001
+2025-09-08 18:18:24,604 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_38.pt
+2025-09-08 18:18:25,105 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:18:25,106 - __main__ - INFO - New best loss: 5.1727
+2025-09-08 18:18:25,106 - __main__ - INFO - Loss improving (trend: -0.0872)
+2025-09-08 18:18:39,864 - __main__ - INFO - Epoch averages - DINO: 5.0936, Cosine: 0.1031, Combined: 5.0987
+2025-09-08 18:18:39,876 - __main__ - INFO - Epoch 40/50 completed in 14.8s
+2025-09-08 18:18:39,877 - __main__ - INFO - DINO Loss: 5.0936, LR: 0.00001
+2025-09-08 18:18:41,086 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_040.png
+2025-09-08 18:18:41,086 - __main__ - INFO - Current loss components - DINO: 7.9285, Cosine: 0.0945, Ratio: 0.012
+2025-09-08 18:18:41,468 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_39.pt
+2025-09-08 18:18:41,975 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:18:41,976 - __main__ - INFO - New best loss: 5.0936
+2025-09-08 18:18:42,354 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_39.pt
+2025-09-08 18:18:42,355 - __main__ - INFO - Loss improving (trend: -0.3204)
+2025-09-08 18:18:57,109 - __main__ - INFO - Epoch averages - DINO: 5.4633, Cosine: 0.1005, Combined: 5.4683
+2025-09-08 18:18:57,124 - __main__ - INFO - Epoch 41/50 completed in 14.8s
+2025-09-08 18:18:57,126 - __main__ - INFO - DINO Loss: 5.4633, LR: 0.00001
+2025-09-08 18:18:57,127 - __main__ - INFO - Loss improving (trend: -0.2987)
+2025-09-08 18:19:12,066 - __main__ - INFO - Epoch averages - DINO: 4.9884, Cosine: 0.0996, Combined: 4.9934
+2025-09-08 18:19:12,080 - __main__ - INFO - Epoch 42/50 completed in 15.0s
+2025-09-08 18:19:12,081 - __main__ - INFO - DINO Loss: 4.9884, LR: 0.00001
+2025-09-08 18:19:12,459 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_41.pt
+2025-09-08 18:19:12,974 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:19:12,975 - __main__ - INFO - New best loss: 4.9884
+2025-09-08 18:19:12,975 - __main__ - INFO - Loss improving (trend: -0.1760)
+2025-09-08 18:19:27,846 - __main__ - INFO - Epoch averages - DINO: 5.1129, Cosine: 0.0933, Combined: 5.1176
+2025-09-08 18:19:27,858 - __main__ - INFO - Epoch 43/50 completed in 14.9s
+2025-09-08 18:19:27,860 - __main__ - INFO - DINO Loss: 5.1129, LR: 0.00001
+2025-09-08 18:19:27,860 - __main__ - INFO - Loss improving (trend: -0.0298)
+2025-09-08 18:19:42,647 - __main__ - INFO - Epoch averages - DINO: 5.2627, Cosine: 0.0987, Combined: 5.2677
+2025-09-08 18:19:42,662 - __main__ - INFO - Epoch 44/50 completed in 14.8s
+2025-09-08 18:19:42,662 - __main__ - INFO - DINO Loss: 5.2627, LR: 0.00000
+2025-09-08 18:19:42,663 - __main__ - INFO - Loss improving (trend: -0.1218)
+2025-09-08 18:19:57,543 - __main__ - INFO - Epoch averages - DINO: 4.8619, Cosine: 0.1004, Combined: 4.8669
+2025-09-08 18:19:57,555 - __main__ - INFO - Epoch 45/50 completed in 14.9s
+2025-09-08 18:19:57,558 - __main__ - INFO - DINO Loss: 4.8619, LR: 0.00000
+2025-09-08 18:19:58,492 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_045.png
+2025-09-08 18:19:58,492 - __main__ - INFO - Current loss components - DINO: 5.0189, Cosine: 0.0822, Ratio: 0.016
+2025-09-08 18:19:58,874 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/best_checkpoint_epoch_44.pt
+2025-09-08 18:19:59,379 - __main__ - INFO - Best model saved: phase2_checkpoints/best.pt
+2025-09-08 18:19:59,380 - __main__ - INFO - New best loss: 4.8619
+2025-09-08 18:19:59,760 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_44.pt
+2025-09-08 18:19:59,761 - __main__ - INFO - Loss improving (trend: -0.1026)
+2025-09-08 18:20:14,615 - __main__ - INFO - Epoch averages - DINO: 5.2503, Cosine: 0.0964, Combined: 5.2552
+2025-09-08 18:20:14,629 - __main__ - INFO - Epoch 46/50 completed in 14.9s
+2025-09-08 18:20:14,630 - __main__ - INFO - DINO Loss: 5.2503, LR: 0.00000
+2025-09-08 18:20:14,630 - __main__ - INFO - Loss improving (trend: -0.0632)
+2025-09-08 18:20:29,517 - __main__ - INFO - Epoch averages - DINO: 4.9892, Cosine: 0.0964, Combined: 4.9940
+2025-09-08 18:20:29,532 - __main__ - INFO - Epoch 47/50 completed in 14.9s
+2025-09-08 18:20:29,535 - __main__ - INFO - DINO Loss: 4.9892, LR: 0.00000
+2025-09-08 18:20:29,535 - __main__ - INFO - Loss improving (trend: -0.0875)
+2025-09-08 18:20:44,319 - __main__ - INFO - Epoch averages - DINO: 5.4771, Cosine: 0.0991, Combined: 5.4821
+2025-09-08 18:20:44,335 - __main__ - INFO - Epoch 48/50 completed in 14.8s
+2025-09-08 18:20:44,335 - __main__ - INFO - DINO Loss: 5.4771, LR: 0.00000
+2025-09-08 18:20:44,335 - __main__ - INFO - Loss plateau/increasing (trend: 0.1597)
+2025-09-08 18:20:59,036 - __main__ - INFO - Epoch averages - DINO: 4.9152, Cosine: 0.1003, Combined: 4.9202
+2025-09-08 18:20:59,050 - __main__ - INFO - Epoch 49/50 completed in 14.7s
+2025-09-08 18:20:59,050 - __main__ - INFO - DINO Loss: 4.9152, LR: 0.00000
+2025-09-08 18:20:59,051 - __main__ - INFO - Loss plateau/increasing (trend: 0.0022)
+2025-09-08 18:21:13,923 - __main__ - INFO - Epoch averages - DINO: 5.3776, Cosine: 0.0971, Combined: 5.3825
+2025-09-08 18:21:13,937 - __main__ - INFO - Epoch 50/50 completed in 14.9s
+2025-09-08 18:21:13,937 - __main__ - INFO - DINO Loss: 5.3776, LR: 0.00000
+2025-09-08 18:21:14,965 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_050.png
+2025-09-08 18:21:14,965 - __main__ - INFO - Current loss components - DINO: 5.3737, Cosine: 0.0939, Ratio: 0.017
+2025-09-08 18:21:15,352 - __main__ - INFO - Checkpoint saved: phase2_checkpoints/checkpoint_epoch_49.pt
+2025-09-08 18:21:15,352 - __main__ - INFO - Loss plateau/increasing (trend: 0.2228)
+2025-09-08 18:21:16,533 - __main__ - INFO - Training plots saved: phase2_plots/training_progress_epoch_050.png
+2025-09-08 18:21:16,533 - __main__ - INFO - Current loss components - DINO: 5.3737, Cosine: 0.0939, Ratio: 0.017
+2025-09-08 18:21:16,533 - __main__ - INFO - Training completed in 00:13:01
+2025-09-08 18:21:16,533 - __main__ - INFO - Best loss achieved: 4.8619
+2025-09-08 18:21:16,533 - __main__ - INFO - Final loss: 5.3776
+2025-09-08 18:21:16,533 - __main__ - INFO - Training successful! Loss improved by 56.8420
+2025-09-08 18:21:16,533 - __main__ - INFO - Phase 2 training complete!
