@@ -16,3 +16,5 @@ Pillow>=9.0.0                  # Image processing
 
 # Optional: Better progress bars and logging
 tqdm>=4.65.0
+
+matplotlib>=3.5.0
